@@ -1,0 +1,94 @@
+.fade-in {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.confetti-wrapper {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.confetti-wrapper::before {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background-image:
+    radial-gradient(circle, #e11d48 6px, transparent 6px),
+    radial-gradient(circle, #fb7185 6px, transparent 6px),
+    radial-gradient(circle, #facc15 6px, transparent 6px);
+  background-size: 60px 60px;
+  animation: confetti-fall 3.5s linear forwards;
+}
+
+@keyframes confetti-fall {
+  from {
+    transform: translateY(-50%);
+  }
+  to {
+    transform: translateY(50%);
+  }
+}
+
+.text-reveal {
+  animation: reveal 0.9s ease forwards;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.glow {
+  animation: glowPulse 2s ease-in-out infinite alternate;
+}
+
+@keyframes glowPulse {
+  from {
+    text-shadow: 0 0 8px rgba(225, 29, 72, 0.4);
+  }
+  to {
+    text-shadow: 0 0 18px rgba(225, 29, 72, 0.8);
+  }
+}
+
+.celebration-effect {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image:
+    radial-gradient(circle, #e11d48 6px, transparent 6px),
+    radial-gradient(circle, #fb7185 6px, transparent 6px),
+    radial-gradient(circle, #facc15 6px, transparent 6px);
+  background-size: 60px 60px;
+  animation: celebrationFlow 4.5s linear forwards;
+}
+
+@keyframes celebrationFlow {
+  from {
+    transform: translateY(-30%);
+  }
+  to {
+    transform: translateY(30%);
+  }
+}
+
